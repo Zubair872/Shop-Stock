@@ -87,11 +87,11 @@ export async function createDemoShop(now = new Date()) {
   const products = await Product.insertMany(buildDemoProducts(user._id, now));
 
   const customers = await Customer.insertMany([
-    { user: user._id, name: "Haji Muhammad Ashraf", phone: "03001234501", creditLimit: 15000, balance: 6200 },
-    { user: user._id, name: "Tariq Mehmood", phone: "03214567802", creditLimit: 10000, balance: 3450 },
-    { user: user._id, name: "Sajid Ali", phone: "03339876503", creditLimit: 8000, balance: 1850 },
-    { user: user._id, name: "Nadia Bibi", phone: "03451122304", creditLimit: 5000, balance: 0 },
-    { user: user._id, name: "Kamran Rasheed", phone: "03125566705", creditLimit: 12000, balance: 4900 },
+    { user: user._id, name: "Haji Muhammad Ashraf", phone: "030*****01", creditLimit: 15000, balance: 6200 },
+    { user: user._id, name: "Tariq Mehmood", phone: "032*****02", creditLimit: 10000, balance: 3450 },
+    { user: user._id, name: "Sajid Ali", phone: "033*****03", creditLimit: 8000, balance: 1850 },
+    { user: user._id, name: "Nadia Bibi", phone: "034*****04", creditLimit: 5000, balance: 0 },
+    { user: user._id, name: "Kamran Rasheed", phone: "031*****05", creditLimit: 12000, balance: 4900 },
   ]);
 
   const dayMs = 24 * 60 * 60 * 1000;
@@ -243,8 +243,8 @@ export async function createDemoShop(now = new Date()) {
   ]);
 
   const suppliers = await Supplier.insertMany([
-    { user: user._id, name: "Al-Madina Wholesale", phone: "03008899001", address: "Akbari Mandi, Lahore", balance: 18500 },
-    { user: user._id, name: "Karachi Oil & Ghee Traders", phone: "03217766502", address: "Jodia Bazar", balance: 9200 },
+    { user: user._id, name: "Al-Madina Wholesale", phone: "030*****01", address: "Akbari Mandi, Lahore", balance: 18500 },
+    { user: user._id, name: "Karachi Oil & Ghee Traders", phone: "032*****02", address: "Jodia Bazar", balance: 9200 },
   ]);
 
   const purchases = await Purchase.insertMany([
